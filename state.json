@@ -7,11 +7,11 @@
    "last_1h_close": 1795939200
   },
   "ETHUSD": {
-   "last_1h_close": 1795939200
+   "last_1h_close": 1795942800
   },
   "EURUSD": {
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,7 +20,7 @@
     "warned": true
    },
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "next_5m_try": 1795839932,
    "src": "GBPUSD=X"
   },
@@ -30,28 +30,28 @@
     "warned": true
    },
    "last_1h_close": 1795800600,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "next_5m_try": 1795818933,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1795806898,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1795827540,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -60,7 +60,7 @@
     "warned": true
    },
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795942812,
+   "next_1h_try": 1795946412,
    "next_5m_try": 1795824334,
    "src": "GC=F"
   }
@@ -1071,6 +1071,36 @@
    "touch_sent": true,
    "touch_t": 1795932600,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1639.95,
+   "close_price": 1624.52,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1795942800,
+   "hunt_level": 1652.68,
+   "hunt_t": 1795928400,
+   "id": "ETHUSD-S-1795942800",
+   "late": false,
+   "level": 1639.95,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 308,
+   "mss_swing_t": 1795924800,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1654.37,
+   "sweep_t": 1795935600,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1652.68,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
