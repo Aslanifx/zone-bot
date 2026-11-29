@@ -11,7 +11,7 @@
   },
   "EURUSD": {
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,7 +20,7 @@
     "warned": true
    },
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "next_5m_try": 1795839932,
    "src": "GBPUSD=X"
   },
@@ -30,28 +30,28 @@
     "warned": true
    },
    "last_1h_close": 1795800600,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "next_5m_try": 1795818933,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1795806898,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1795827540,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -60,7 +60,7 @@
     "warned": true
    },
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795932012,
+   "next_1h_try": 1795935612,
    "next_5m_try": 1795824334,
    "src": "GC=F"
   }
@@ -148,35 +148,6 @@
    "top": 1.317228078842163,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 158.78799438476562,
-   "close_price": 159.21400451660156,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1795500000,
-   "hunt_level": 158.78799438476562,
-   "hunt_t": 1795399200,
-   "id": "USDJPY-B-1795500000",
-   "late": false,
-   "level": 159.10299682617188,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 234,
-   "mss_swing_t": 1795474800,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 158.7740020751953,
-   "sweep_t": 1795482000,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 159.10299682617188,
-   "touch_sent": true,
-   "touch_t": 1795522800,
-   "touched": true,
    "win": []
   },
   {
