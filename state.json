@@ -7,11 +7,11 @@
    "last_1h_close": 1795917600
   },
   "ETHUSD": {
-   "last_1h_close": 1795917600
+   "last_1h_close": 1795921200
   },
   "EURUSD": {
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,7 +20,7 @@
     "warned": true
    },
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "next_5m_try": 1795839932,
    "src": "GBPUSD=X"
   },
@@ -30,28 +30,28 @@
     "warned": true
    },
    "last_1h_close": 1795800600,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "next_5m_try": 1795818933,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1795827540,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -60,7 +60,7 @@
     "warned": true
    },
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795921212,
+   "next_1h_try": 1795924812,
    "next_5m_try": 1795824334,
    "src": "GC=F"
   }
@@ -148,37 +148,6 @@
    "top": 1.317228078842163,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 60687.29,
-   "close_price": 60001.98,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1795489200,
-   "hunt_level": 61515.0,
-   "hunt_t": 1795474800,
-   "id": "BTCUSD-S-1795489200",
-   "late": false,
-   "level": 60687.29,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 232,
-   "mss_swing_t": 1795460400,
-   "notified": true,
-   "src": "coinbase:BTC-USD",
-   "sweep_extreme": 61603.49,
-   "sweep_t": 1795482000,
-   "symbol": "BTCUSD",
-   "tf": "1H",
-   "top": 61515.0,
-   "touch_sent": true,
-   "touch_t": 1795497600,
-   "touched": true,
    "win": []
   },
   {
