@@ -11,7 +11,7 @@
   },
   "EURUSD": {
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,7 +20,7 @@
     "warned": true
    },
    "last_1h_close": 1795820400,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "next_5m_try": 1795839932,
    "src": "GBPUSD=X"
   },
@@ -30,28 +30,28 @@
     "warned": true
    },
    "last_1h_close": 1795800600,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "next_5m_try": 1795818933,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1795806899,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1795806898,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1795827540,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -60,7 +60,7 @@
     "warned": true
    },
    "last_1h_close": 1795806000,
-   "next_1h_try": 1795950012,
+   "next_1h_try": 1795953612,
    "next_5m_try": 1795824334,
    "src": "GC=F"
   }
@@ -148,36 +148,6 @@
    "top": 1.317228078842163,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 49581.0,
-   "close_price": 49425.0,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1795518000,
-   "hunt_level": 49873.0,
-   "hunt_t": 1795446000,
-   "id": "US30-S-1795518000",
-   "late": false,
-   "level": 49581.0,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 238,
-   "mss_swing_t": 1795474800,
-   "notified": true,
-   "src": "yahoo:YM=F",
-   "sweep_extreme": 49880.0,
-   "sweep_t": 1795482000,
-   "symbol": "US30",
-   "tf": "1H",
-   "top": 49873.0,
-   "touch_sent": true,
-   "touch_t": 1795530900,
-   "touched": true,
    "win": []
   },
   {
