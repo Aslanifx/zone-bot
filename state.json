@@ -980,8 +980,9 @@
    "symbol": "SPX500",
    "tf": "1H",
    "top": 7384.25,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796130600,
+   "touched": true,
    "win": []
   }
  ]
