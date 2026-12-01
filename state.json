@@ -7,10 +7,10 @@
    "last_1h_close": 1796112000
   },
   "ETHUSD": {
-   "last_1h_close": 1796112000
+   "last_1h_close": 1796115600
   },
   "EURUSD": {
-   "last_1h_close": 1796112000,
+   "last_1h_close": 1796115600,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -18,20 +18,19 @@
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796059800,
-   "next_1h_try": 1796115612,
+   "last_1h_close": 1796115600,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796112000,
+   "last_1h_close": 1796115600,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796112000,
+   "last_1h_close": 1796115600,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796112000,
+   "last_1h_close": 1796115600,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -39,7 +38,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796112000,
+   "last_1h_close": 1796115600,
    "src": "GC=F"
   }
  },
