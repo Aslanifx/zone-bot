@@ -7,38 +7,38 @@
    "last_1h_close": 1796119200
   },
   "ETHUSD": {
-   "last_1h_close": 1796119200
+   "last_1h_close": 1796122800
   },
   "EURUSD": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796126400,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796119200,
+   "last_1h_close": 1796122800,
    "src": "GC=F"
   }
  },
@@ -94,37 +94,6 @@
    "top": 1.317228078842163,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 159.0970001220703,
-   "close_price": 159.281005859375,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1795690800,
-   "hunt_level": 159.0970001220703,
-   "hunt_t": 1795665600,
-   "id": "USDJPY-B-1795690800",
-   "late": false,
-   "level": 159.26100158691406,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 267,
-   "mss_swing_t": 1795669200,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 159.08200073242188,
-   "sweep_t": 1795680000,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 159.26100158691406,
-   "touch_sent": true,
-   "touch_t": 1795691400,
-   "touched": true,
    "win": []
   },
   {
@@ -1009,6 +978,36 @@
    "symbol": "EURUSD",
    "tf": "1H",
    "top": 1.091226577758789,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7352.75,
+   "close_price": 7384.0,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796122800,
+   "hunt_level": 7352.75,
+   "hunt_t": 1796086800,
+   "id": "SPX500-B-1796122800",
+   "late": false,
+   "level": 7384.25,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 335,
+   "mss_swing_t": 1796094000,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7351.5,
+   "sweep_t": 1796104800,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7384.25,
    "touch_t": null,
    "touched": false,
    "win": []
