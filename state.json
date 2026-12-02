@@ -7,7 +7,7 @@
    "last_1h_close": 1796248800
   },
   "ETHUSD": {
-   "last_1h_close": 1796245200
+   "last_1h_close": 1796248800
   },
   "EURUSD": {
    "last_1h_close": 1796248800,
@@ -815,8 +815,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 60085.36,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796248800,
+   "touched": true,
    "win": []
   }
  ]
