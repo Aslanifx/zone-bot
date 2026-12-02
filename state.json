@@ -4,34 +4,37 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796184000
+   "last_1h_close": 1796187600
   },
   "ETHUSD": {
    "last_1h_close": 1796184000
   },
   "EURUSD": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796187600,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796187600,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1796146200,
-   "next_1h_try": 1796187612,
+   "next_1h_try": 1796191212,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796173200,
+   "next_1h_try": 1796191212,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796173200,
+   "next_1h_try": 1796191212,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796173200,
+   "next_1h_try": 1796191212,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -39,7 +42,8 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796184000,
+   "last_1h_close": 1796173200,
+   "next_1h_try": 1796191212,
    "src": "GC=F"
   }
  },
@@ -756,6 +760,64 @@
    "touch_sent": true,
    "touch_t": 1796173200,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1.0855406522750854,
+   "close_price": 1.0864840745925903,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796187600,
+   "hunt_level": 1.0855406522750854,
+   "hunt_t": 1796137200,
+   "id": "EURUSD-B-1796187600",
+   "late": false,
+   "level": 1.0864840745925903,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 341,
+   "mss_swing_t": 1796166000,
+   "notified": true,
+   "src": "yahoo:EURUSD=X",
+   "sweep_extreme": 1.0854227542877197,
+   "sweep_t": 1796173200,
+   "symbol": "EURUSD",
+   "tf": "1H",
+   "top": 1.0864840745925903,
+   "touch_sent": true,
+   "touch_t": 1796187633,
+   "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 59477.01,
+   "close_price": 60073.9,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796187600,
+   "hunt_level": 59477.01,
+   "hunt_t": 1796166000,
+   "id": "BTCUSD-B-1796187600",
+   "late": false,
+   "level": 60054.19,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 343,
+   "mss_swing_t": 1796176800,
+   "notified": true,
+   "src": "coinbase:BTC-USD",
+   "sweep_extreme": 59450.45,
+   "sweep_t": 1796180400,
+   "symbol": "BTCUSD",
+   "tf": "1H",
+   "top": 60054.19,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
