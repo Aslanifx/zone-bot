@@ -872,8 +872,9 @@
    "symbol": "USDJPY",
    "tf": "1H",
    "top": 160.9810028076172,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796288700,
+   "touched": true,
    "win": []
   }
  ]
