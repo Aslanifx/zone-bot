@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796288400
+   "last_1h_close": 1796292000
   },
   "ETHUSD": {
-   "last_1h_close": 1796288400
+   "last_1h_close": 1796292000
   },
   "EURUSD": {
    "last_1h_close": 1796292000,
@@ -874,6 +874,63 @@
    "top": 160.9810028076172,
    "touch_sent": true,
    "touch_t": 1796288700,
+   "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 55111.0,
+   "close_price": 52908.51,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796292000,
+   "hunt_level": 64023.69,
+   "hunt_t": 1795093200,
+   "id": "BTCUSD-S-1796292000",
+   "late": false,
+   "level": 55111.0,
+   "modes": [
+    "L"
+   ],
+   "msg_id": 361,
+   "mss_swing_t": 1795240800,
+   "notified": true,
+   "src": "coinbase:BTC-USD",
+   "sweep_extreme": 64520.28,
+   "sweep_t": 1795442400,
+   "symbol": "BTCUSD",
+   "tf": "1H",
+   "top": 64023.69,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1535.49,
+   "close_price": 1527.42,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796292000,
+   "hunt_level": 1815.3,
+   "hunt_t": 1795096800,
+   "id": "ETHUSD-S-1796292000",
+   "late": false,
+   "level": 1535.49,
+   "modes": [
+    "L"
+   ],
+   "msg_id": 362,
+   "mss_swing_t": 1795233600,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1843.67,
+   "sweep_t": 1795442400,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1815.3,
+   "touch_sent": true,
+   "touch_t": 1796292000,
    "touched": true,
    "win": []
   }
