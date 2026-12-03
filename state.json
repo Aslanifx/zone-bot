@@ -23,18 +23,15 @@
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796266800,
-   "next_1h_try": 1796275260,
+   "last_1h_close": 1796277600,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796266800,
-   "next_1h_try": 1796275260,
+   "last_1h_close": 1796277600,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796266800,
-   "next_1h_try": 1796275260,
+   "last_1h_close": 1796277600,
    "src": "YM=F"
   },
   "USDJPY": {
