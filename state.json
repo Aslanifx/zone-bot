@@ -1,6 +1,6 @@
 {
  "algo": 3,
- "heartbeat": "2026-12-03",
+ "heartbeat": "2026-12-04",
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
@@ -10,16 +10,18 @@
    "last_1h_close": 1796338800
   },
   "EURUSD": {
-   "last_1h_close": 1796338800,
+   "last_1h_close": 1796335200,
+   "next_1h_try": 1796343668,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796338800,
+   "last_1h_close": 1796335200,
+   "next_1h_try": 1796343668,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1796319000,
-   "next_1h_try": 1796342412,
+   "next_1h_try": 1796346012,
    "src": "^GDAXI"
   },
   "NAS100": {
