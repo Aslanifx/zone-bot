@@ -4,109 +4,46 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796371200
+   "last_1h_close": 1796374800
   },
   "ETHUSD": {
-   "last_1h_close": 1796371200
+   "last_1h_close": 1796374800
   },
   "EURUSD": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796319000,
-   "next_1h_try": 1796374812,
+   "last_1h_close": 1796374800,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796378400,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796371200,
+   "last_1h_close": 1796374800,
    "src": "GC=F"
   }
  },
  "version": 1,
  "zones": [
-  {
-   "backfill": false,
-   "bottom": 1639.95,
-   "close_price": 1624.52,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1795942800,
-   "hunt_level": 1652.68,
-   "hunt_t": 1795928400,
-   "id": "ETHUSD-S-1795942800",
-   "late": false,
-   "level": 1639.95,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 308,
-   "mss_swing_t": 1795924800,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1654.37,
-   "sweep_t": 1795935600,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1652.68,
-   "touch_sent": true,
-   "touch_t": 1795958400,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 59071.99,
-   "close_price": 58665.91,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1795942800,
-   "hunt_level": 59561.55,
-   "hunt_t": 1795928400,
-   "id": "BTCUSD-S-1795942800",
-   "late": false,
-   "level": 59071.99,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 309,
-   "mss_swing_t": 1795914000,
-   "notified": true,
-   "src": "coinbase:BTC-USD",
-   "sweep_extreme": 59584.62,
-   "sweep_t": 1795935600,
-   "symbol": "BTCUSD",
-   "tf": "1H",
-   "top": 59561.55,
-   "touch_sent": true,
-   "touch_t": 1795952100,
-   "touched": true,
-   "win": []
-  },
   {
    "backfill": false,
    "bottom": 1650.48,
