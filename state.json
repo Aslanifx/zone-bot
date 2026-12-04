@@ -4,41 +4,41 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796403600
+   "last_1h_close": 1796407200
   },
   "ETHUSD": {
-   "last_1h_close": 1796403600
+   "last_1h_close": 1796407200
   },
   "EURUSD": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796405400,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796410800,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796403600,
+   "last_1h_close": 1796407200,
    "src": "GC=F"
   }
  },
@@ -929,6 +929,34 @@
    "touch_sent": true,
    "touch_t": 1796393700,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 50291.45,
+   "close_price": 50078.25,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796407200,
+   "hunt_level": 52564.63,
+   "hunt_t": 1796364000,
+   "id": "BTCUSD-S-1796407200",
+   "late": false,
+   "level": 50291.45,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 372,
+   "mss_swing_t": 1796378400,
+   "notified": true,
+   "src": "coinbase:BTC-USD",
+   "sweep_extreme": 52686.05,
+   "sweep_t": 1796389200,
+   "symbol": "BTCUSD",
+   "tf": "1H",
+   "top": 52564.63,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
