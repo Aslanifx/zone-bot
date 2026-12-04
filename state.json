@@ -10,13 +10,11 @@
    "last_1h_close": 1796342400
   },
   "EURUSD": {
-   "last_1h_close": 1796335200,
-   "next_1h_try": 1796343668,
+   "last_1h_close": 1796346000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796335200,
-   "next_1h_try": 1796343668,
+   "last_1h_close": 1796346000,
    "src": "GBPUSD=X"
   },
   "GER40": {
