@@ -4,35 +4,35 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796407200
+   "last_1h_close": 1796410800
   },
   "ETHUSD": {
-   "last_1h_close": 1796407200
+   "last_1h_close": 1796410800
   },
   "EURUSD": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1796405400,
    "next_1h_try": 1796411442,
-   "next_5m_try": 1796410544,
+   "next_5m_try": 1796411463,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -40,7 +40,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796407200,
+   "last_1h_close": 1796410800,
    "src": "GC=F"
   }
  },
@@ -950,6 +950,62 @@
    ],
    "msg_id": 372,
    "mss_swing_t": 1796378400,
+   "notified": true,
+   "src": "coinbase:BTC-USD",
+   "sweep_extreme": 52686.05,
+   "sweep_t": 1796389200,
+   "symbol": "BTCUSD",
+   "tf": "1H",
+   "top": 52564.63,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 50961.0,
+   "close_price": 50938.0,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796410800,
+   "hunt_level": 51459.0,
+   "hunt_t": 1796241600,
+   "id": "US30-S-1796410800",
+   "late": false,
+   "level": 50961.0,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 373,
+   "mss_swing_t": 1796371200,
+   "notified": true,
+   "src": "yahoo:YM=F",
+   "sweep_extreme": 51469.0,
+   "sweep_t": 1796392800,
+   "symbol": "US30",
+   "tf": "1H",
+   "top": 51459.0,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 50001.0,
+   "close_price": 48918.23,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796410800,
+   "hunt_level": 52564.63,
+   "hunt_t": 1796364000,
+   "id": "BTCUSD-S-1796410800",
+   "late": false,
+   "level": 50001.0,
+   "modes": [
+    "L"
+   ],
+   "msg_id": 374,
+   "mss_swing_t": 1796371200,
    "notified": true,
    "src": "coinbase:BTC-USD",
    "sweep_extreme": 52686.05,
