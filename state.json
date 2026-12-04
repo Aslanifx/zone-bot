@@ -19,8 +19,8 @@
   },
   "GER40": {
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796411442,
-   "next_5m_try": 1796411463,
+   "next_1h_try": 1796412941,
+   "next_5m_try": 1796412341,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -985,8 +985,9 @@
    "symbol": "US30",
    "tf": "1H",
    "top": 51459.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796411100,
+   "touched": true,
    "win": []
   },
   {
