@@ -18,6 +18,9 @@
    "src": "GBPUSD=X"
   },
   "GER40": {
+   "fail_5m": {
+    "first": 1796423440
+   },
    "last_1h_close": 1796405400,
    "next_1h_try": 1796425212,
    "next_5m_try": 1796423146,
