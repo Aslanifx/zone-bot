@@ -27,23 +27,23 @@
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796421600,
+   "last_1h_close": 1796425199,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796421600,
+   "last_1h_close": 1796425199,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796421600,
+   "last_1h_close": 1796425198,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796421600,
+   "last_1h_close": 1796425185,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796421600,
+   "last_1h_close": 1796425198,
    "src": "GC=F"
   }
  },
