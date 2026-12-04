@@ -4,7 +4,7 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796418000
+   "last_1h_close": 1796421600
   },
   "ETHUSD": {
    "last_1h_close": 1796421600
@@ -20,7 +20,7 @@
   "GER40": {
    "last_1h_close": 1796405400,
    "next_1h_try": 1796425212,
-   "next_5m_try": 1796421930,
+   "next_5m_try": 1796422538,
    "src": "^GDAXI"
   },
   "NAS100": {
