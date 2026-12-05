@@ -7,16 +7,16 @@
    "last_1h_close": 1796490000
   },
   "ETHUSD": {
-   "last_1h_close": 1796490000
+   "last_1h_close": 1796493600
   },
   "EURUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -25,7 +25,7 @@
     "warned": true
    },
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "next_5m_try": 1796423146,
    "src": "^GDAXI"
   },
@@ -35,63 +35,33 @@
     "warned": true
    },
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "next_5m_try": 1796442943,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796493612,
+   "next_1h_try": 1796497212,
    "src": "GC=F"
   }
  },
  "version": 1,
  "zones": [
-  {
-   "backfill": false,
-   "bottom": 7319.75,
-   "close_price": 7365.0,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1796061600,
-   "hunt_level": 7319.75,
-   "hunt_t": 1796040000,
-   "id": "SPX500-B-1796061600",
-   "late": false,
-   "level": 7362.0,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 330,
-   "mss_swing_t": 1796047200,
-   "notified": true,
-   "src": "yahoo:ES=F",
-   "sweep_extreme": 7314.5,
-   "sweep_t": 1796050800,
-   "symbol": "SPX500",
-   "tf": "1H",
-   "top": 7362.0,
-   "touch_sent": true,
-   "touch_t": 1796063400,
-   "touched": true,
-   "win": []
-  },
   {
    "backfill": false,
    "bottom": 1618.44,
