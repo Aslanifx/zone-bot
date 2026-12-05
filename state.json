@@ -31,7 +31,8 @@
   },
   "NAS100": {
    "fail_5m": {
-    "first": 1796443258
+    "first": 1796443258,
+    "warned": true
    },
    "last_1h_close": 1796421600,
    "next_1h_try": 1796450412,
