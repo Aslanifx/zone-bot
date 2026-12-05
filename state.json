@@ -7,16 +7,16 @@
    "last_1h_close": 1796450400
   },
   "ETHUSD": {
-   "last_1h_close": 1796450400
+   "last_1h_close": 1796454000
   },
   "EURUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -25,7 +25,7 @@
     "warned": true
    },
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "next_5m_try": 1796423146,
    "src": "^GDAXI"
   },
@@ -35,63 +35,33 @@
     "warned": true
    },
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "next_5m_try": 1796442943,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796454012,
+   "next_1h_try": 1796457612,
    "src": "GC=F"
   }
  },
  "version": 1,
  "zones": [
-  {
-   "backfill": false,
-   "bottom": 159.36700439453125,
-   "close_price": 159.6820068359375,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1796022000,
-   "hunt_level": 159.36700439453125,
-   "hunt_t": 1795777200,
-   "id": "USDJPY-B-1796022000",
-   "late": false,
-   "level": 159.66000366210938,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 317,
-   "mss_swing_t": 1795996800,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 159.36599731445312,
-   "sweep_t": 1796004000,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 159.66000366210938,
-   "touch_sent": true,
-   "touch_t": 1796023200,
-   "touched": true,
-   "win": []
-  },
   {
    "backfill": false,
    "bottom": 50960.0,
