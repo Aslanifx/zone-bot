@@ -4,7 +4,7 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1796428800
+   "last_1h_close": 1796432400
   },
   "ETHUSD": {
    "last_1h_close": 1796428800
@@ -25,14 +25,14 @@
     "warned": true
    },
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796432412,
+   "next_1h_try": 1796436012,
    "next_5m_try": 1796423146,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1796425199,
    "next_1h_try": 1796432745,
-   "next_5m_try": 1796432145,
+   "next_5m_try": 1796433064,
    "src": "NQ=F"
   },
   "SPX500": {
