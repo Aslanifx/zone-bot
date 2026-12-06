@@ -30,13 +30,8 @@
    "src": "^GDAXI"
   },
   "NAS100": {
-   "fail_5m": {
-    "first": 1796443258,
-    "warned": true
-   },
    "last_1h_close": 1796425199,
    "next_1h_try": 1796601612,
-   "next_5m_try": 1796442943,
    "src": "NQ=F"
   },
   "SPX500": {
