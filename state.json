@@ -7,16 +7,16 @@
    "last_1h_close": 1796518800
   },
   "ETHUSD": {
-   "last_1h_close": 1796518800
+   "last_1h_close": 1796522400
   },
   "EURUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1796432340,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -25,7 +25,7 @@
     "warned": true
    },
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "next_5m_try": 1796423146,
    "src": "^GDAXI"
   },
@@ -35,61 +35,33 @@
     "warned": true
    },
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "next_5m_try": 1796442943,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1796421600,
-   "next_1h_try": 1796522412,
+   "next_1h_try": 1796526012,
    "src": "GC=F"
   }
  },
  "version": 1,
  "zones": [
-  {
-   "backfill": false,
-   "bottom": 1.0886130332946777,
-   "close_price": 1.0893245935440063,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1796090400,
-   "hunt_level": 1.0886130332946777,
-   "hunt_t": 1796068800,
-   "id": "EURUSD-B-1796090400",
-   "late": false,
-   "level": 1.0893245935440063,
-   "modes": [
-    "N"
-   ],
-   "msg_id": null,
-   "mss_swing_t": 1796068800,
-   "notified": true,
-   "src": "yahoo:EURUSD=X",
-   "sweep_extreme": 1.0883761644363403,
-   "sweep_t": 1796076000,
-   "symbol": "EURUSD",
-   "tf": "1H",
-   "top": 1.0893245935440063,
-   "touch_t": 1796090400,
-   "touched": true,
-   "win": []
-  },
   {
    "backfill": false,
    "bottom": 1.0886130332946777,
