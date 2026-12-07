@@ -1,6 +1,6 @@
 {
  "algo": 3,
- "heartbeat": "2026-12-06",
+ "heartbeat": "2026-12-07",
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
@@ -11,12 +11,12 @@
   },
   "EURUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796601612,
+   "next_1h_try": 1796605212,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1796425200,
-   "next_1h_try": 1796601612,
+   "next_1h_try": 1796605212,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -25,33 +25,28 @@
     "warned": true
    },
    "last_1h_close": 1796405400,
-   "next_1h_try": 1796601612,
+   "next_1h_try": 1796605212,
    "next_5m_try": 1796423146,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796425199,
-   "next_1h_try": 1796601612,
+   "last_1h_close": 1796601600,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796425199,
-   "next_1h_try": 1796601612,
+   "last_1h_close": 1796601600,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796425198,
-   "next_1h_try": 1796601612,
+   "last_1h_close": 1796601600,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796421600,
-   "next_1h_try": 1796601612,
+   "last_1h_close": 1796605200,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796425198,
-   "next_1h_try": 1796601612,
+   "last_1h_close": 1796601600,
    "src": "GC=F"
   }
  },
@@ -761,6 +756,63 @@
    "touch_sent": true,
    "touch_t": 1796532000,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 26870.25,
+   "close_price": 27102.5,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796601600,
+   "hunt_level": 26870.25,
+   "hunt_t": 1796043600,
+   "id": "NAS100-B-1796601600",
+   "late": false,
+   "level": 27068.0,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 385,
+   "mss_swing_t": 1796410800,
+   "notified": true,
+   "src": "yahoo:NQ=F",
+   "sweep_extreme": 26818.75,
+   "sweep_t": 1796414400,
+   "symbol": "NAS100",
+   "tf": "1H",
+   "top": 27068.0,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7295.5,
+   "close_price": 7328.75,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796601600,
+   "hunt_level": 7295.5,
+   "hunt_t": 1796407200,
+   "id": "SPX500-B-1796601600",
+   "late": false,
+   "level": 7322.25,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 386,
+   "mss_swing_t": 1796410800,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7278.25,
+   "sweep_t": 1796414400,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7322.25,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
