@@ -782,8 +782,9 @@
    "symbol": "NAS100",
    "tf": "1H",
    "top": 27068.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796601600,
+   "touched": true,
    "win": []
   },
   {
