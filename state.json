@@ -1,13 +1,13 @@
 {
  "algo": 3,
- "heartbeat": "2026-12-07",
+ "heartbeat": "2026-12-08",
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
    "last_1h_close": 1796684400
   },
   "ETHUSD": {
-   "last_1h_close": 1796684400
+   "last_1h_close": 1796688000
   },
   "EURUSD": {
    "last_1h_close": 1796684400,
@@ -19,7 +19,7 @@
   },
   "GER40": {
    "last_1h_close": 1796664600,
-   "next_1h_try": 1796688012,
+   "next_1h_try": 1796691612,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -808,6 +808,35 @@
    "touch_sent": true,
    "touch_t": 1796684410,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1444.92,
+   "close_price": 1441.86,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796688000,
+   "hunt_level": 1461.99,
+   "hunt_t": 1796673600,
+   "id": "ETHUSD-S-1796688000",
+   "late": false,
+   "level": 1444.92,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 406,
+   "mss_swing_t": 1796677200,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1462.29,
+   "sweep_t": 1796684400,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1461.99,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
