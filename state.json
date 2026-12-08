@@ -10,70 +10,40 @@
    "last_1h_close": 1796716800
   },
   "EURUSD": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796664600,
-   "next_1h_try": 1796720412,
+   "last_1h_close": 1796720400,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796724000,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796716800,
+   "last_1h_close": 1796720400,
    "src": "GC=F"
   }
  },
  "version": 1,
  "zones": [
-  {
-   "backfill": false,
-   "bottom": 160.74600219726562,
-   "close_price": 160.6739959716797,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1796288400,
-   "hunt_level": 160.9810028076172,
-   "hunt_t": 1796230800,
-   "id": "USDJPY-S-1796288400",
-   "late": false,
-   "level": 160.74600219726562,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 359,
-   "mss_swing_t": 1796263200,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 160.98399353027344,
-   "sweep_t": 1796274000,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 160.9810028076172,
-   "touch_sent": true,
-   "touch_t": 1796288700,
-   "touched": true,
-   "win": []
-  },
   {
    "backfill": false,
    "bottom": 55111.0,
@@ -956,6 +926,36 @@
    "touch_sent": true,
    "touch_t": 1796710200,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 25789.8203125,
+   "close_price": 25938.279296875,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796720400,
+   "hunt_level": 25789.8203125,
+   "hunt_t": 1796652000,
+   "id": "GER40-B-1796720400",
+   "late": false,
+   "level": 25936.009765625,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 420,
+   "mss_swing_t": 1796641200,
+   "notified": true,
+   "src": "yahoo:^GDAXI",
+   "sweep_extreme": 25789.80078125,
+   "sweep_t": 1796659200,
+   "symbol": "GER40",
+   "tf": "1H",
+   "top": 25936.009765625,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
