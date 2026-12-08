@@ -955,8 +955,9 @@
    "symbol": "NAS100",
    "tf": "1H",
    "top": 26742.5,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796742000,
+   "touched": true,
    "win": []
   },
   {
@@ -985,8 +986,9 @@
    "symbol": "SPX500",
    "tf": "1H",
    "top": 7273.25,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796742000,
+   "touched": true,
    "win": []
   },
   {
@@ -1042,8 +1044,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1462.29,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796742300,
+   "touched": true,
    "win": []
   }
  ]
