@@ -10,27 +10,27 @@
    "last_1h_close": 1796738400
   },
   "EURUSD": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796745600,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796745600,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796742000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796742000,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796742000,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796742000,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -38,7 +38,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796738400,
+   "last_1h_close": 1796742000,
    "src": "GC=F"
   }
  },
@@ -927,6 +927,66 @@
    "touch_sent": true,
    "touch_t": 1796729711,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 26585.0,
+   "close_price": 26799.0,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796742000,
+   "hunt_level": 26585.0,
+   "hunt_t": 1796724000,
+   "id": "NAS100-B-1796742000",
+   "late": false,
+   "level": 26742.5,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 424,
+   "mss_swing_t": 1796720400,
+   "notified": true,
+   "src": "yahoo:NQ=F",
+   "sweep_extreme": 26576.0,
+   "sweep_t": 1796734800,
+   "symbol": "NAS100",
+   "tf": "1H",
+   "top": 26742.5,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7244.75,
+   "close_price": 7275.25,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796742000,
+   "hunt_level": 7244.75,
+   "hunt_t": 1796724000,
+   "id": "SPX500-B-1796742000",
+   "late": false,
+   "level": 7273.25,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 425,
+   "mss_swing_t": 1796720400,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7243.5,
+   "sweep_t": 1796734800,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7273.25,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
