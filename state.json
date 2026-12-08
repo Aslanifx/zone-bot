@@ -1015,8 +1015,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 48059.41,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796753100,
+   "touched": true,
    "win": []
   },
   {
