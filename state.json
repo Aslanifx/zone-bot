@@ -10,36 +10,36 @@
    "last_1h_close": 1796842800
   },
   "EURUSD": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796850000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796850000,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1796837400,
-   "next_1h_try": 1796846438,
+   "next_1h_try": 1796847666,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796846400,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796846400,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796846400,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796850000,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796842800,
+   "last_1h_close": 1796846400,
    "src": "GC=F"
   }
  },
@@ -1408,6 +1408,62 @@
    "touch_sent": true,
    "touch_t": 1796835600,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 3793.39990234375,
+   "close_price": 3792.300048828125,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796846400,
+   "hunt_level": 3826.300048828125,
+   "hunt_t": 1796738400,
+   "id": "XAUUSD-S-1796846400",
+   "late": false,
+   "level": 3793.39990234375,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 471,
+   "mss_swing_t": 1796817600,
+   "notified": true,
+   "src": "yahoo:GC=F",
+   "sweep_extreme": 3841.699951171875,
+   "sweep_t": 1796828400,
+   "symbol": "XAUUSD",
+   "tf": "1H",
+   "top": 3826.300048828125,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 50537.0,
+   "close_price": 50435.0,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1796846400,
+   "hunt_level": 50988.0,
+   "hunt_t": 1796641200,
+   "id": "US30-S-1796846400",
+   "late": false,
+   "level": 50537.0,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 472,
+   "mss_swing_t": 1796817600,
+   "notified": true,
+   "src": "yahoo:YM=F",
+   "sweep_extreme": 51031.0,
+   "sweep_t": 1796824800,
+   "symbol": "US30",
+   "tf": "1H",
+   "top": 50988.0,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
