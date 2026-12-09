@@ -1166,8 +1166,9 @@
    "symbol": "XAUUSD",
    "tf": "1H",
    "top": 3823.10009765625,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796781600,
+   "touched": true,
    "win": []
   },
   {
@@ -1196,8 +1197,9 @@
    "symbol": "GBPUSD",
    "tf": "1H",
    "top": 1.3019307851791382,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796782210,
+   "touched": true,
    "win": []
   }
  ]
