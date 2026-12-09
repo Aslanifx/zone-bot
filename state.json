@@ -1284,8 +1284,9 @@
    "symbol": "GER40",
    "tf": "1H",
    "top": 25847.009765625,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796817300,
+   "touched": true,
    "win": []
   },
   {
