@@ -1257,8 +1257,9 @@
    "symbol": "EURUSD",
    "tf": "1H",
    "top": 1.087074637413025,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796800200,
+   "touched": true,
    "win": []
   },
   {
@@ -1313,8 +1314,9 @@
    "symbol": "GBPUSD",
    "tf": "1H",
    "top": 1.3021003007888794,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796800200,
+   "touched": true,
    "win": []
   }
  ]
