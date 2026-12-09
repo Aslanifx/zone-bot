@@ -10,7 +10,7 @@
    "last_1h_close": 1796821200
   },
   "EURUSD": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -18,19 +18,19 @@
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -38,7 +38,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796821200,
+   "last_1h_close": 1796824800,
    "src": "GC=F"
   }
  },
@@ -100,36 +100,6 @@
    "top": 27714.25,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 160.65499877929688,
-   "close_price": 160.49899291992188,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1796392800,
-   "hunt_level": 161.1320037841797,
-   "hunt_t": 1796346000,
-   "id": "USDJPY-S-1796392800",
-   "late": false,
-   "level": 160.65499877929688,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 370,
-   "mss_swing_t": 1796364000,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 161.16600036621094,
-   "sweep_t": 1796382000,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 161.1320037841797,
-   "touch_sent": true,
-   "touch_t": 1796393700,
-   "touched": true,
    "win": []
   },
   {
@@ -1342,6 +1312,34 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1465.98,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7212.25,
+   "close_price": 7254.75,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796824800,
+   "hunt_level": 7212.25,
+   "hunt_t": 1796688000,
+   "id": "SPX500-B-1796824800",
+   "late": false,
+   "level": 7246.0,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 455,
+   "mss_swing_t": 1796781600,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7212.0,
+   "sweep_t": 1796792400,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7246.0,
    "touch_t": null,
    "touched": false,
    "win": []
