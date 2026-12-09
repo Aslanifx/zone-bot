@@ -1399,8 +1399,9 @@
    "symbol": "XAUUSD",
    "tf": "1H",
    "top": 3812.60009765625,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796830800,
+   "touched": true,
    "win": []
   },
   {
@@ -1457,8 +1458,9 @@
    "symbol": "GER40",
    "tf": "1H",
    "top": 25996.25,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796830200,
+   "touched": true,
    "win": []
   }
  ]
