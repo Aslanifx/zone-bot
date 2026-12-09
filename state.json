@@ -1493,8 +1493,9 @@
    "symbol": "XAUUSD",
    "tf": "1H",
    "top": 3841.699951171875,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796852400,
+   "touched": true,
    "win": []
   }
  ]
