@@ -19,7 +19,7 @@
   },
   "GER40": {
    "last_1h_close": 1796837400,
-   "next_1h_try": 1796844941,
+   "next_1h_try": 1796846438,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -1229,8 +1229,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1465.98,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1796844900,
+   "touched": true,
    "win": []
   },
   {
