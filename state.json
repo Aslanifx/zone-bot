@@ -7,7 +7,7 @@
    "last_1h_close": 1796814000
   },
   "ETHUSD": {
-   "last_1h_close": 1796810400
+   "last_1h_close": 1796814000
   },
   "EURUSD": {
    "last_1h_close": 1796814000,
@@ -1316,6 +1316,35 @@
    "top": 25847.009765625,
    "touch_t": null,
    "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1405.74,
+   "close_price": 1446.87,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1796814000,
+   "hunt_level": 1405.74,
+   "hunt_t": 1796745600,
+   "id": "ETHUSD-B-1796814000",
+   "late": false,
+   "level": 1446.99,
+   "modes": [
+    "L"
+   ],
+   "msg_id": 451,
+   "mss_swing_t": 1796752800,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1401.4,
+   "sweep_t": 1796785200,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1446.99,
+   "touch_sent": true,
+   "touch_t": 1796814000,
+   "touched": true,
    "win": []
   }
  ]
