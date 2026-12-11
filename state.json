@@ -7,38 +7,38 @@
    "last_1h_close": 1796997600
   },
   "ETHUSD": {
-   "last_1h_close": 1796997600
+   "last_1h_close": 1797001200
   },
   "EURUSD": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797004800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797004800,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797001200,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797001200,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797001200,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797001200,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797004800,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1796997600,
+   "last_1h_close": 1797001200,
    "src": "GC=F"
   }
  },
@@ -1735,6 +1735,35 @@
    "touch_sent": true,
    "touch_t": 1796993100,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1427.56,
+   "close_price": 1413.78,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1797001200,
+   "hunt_level": 1464.81,
+   "hunt_t": 1796950800,
+   "id": "ETHUSD-S-1797001200",
+   "late": false,
+   "level": 1427.56,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 496,
+   "mss_swing_t": 1796972400,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1466.5,
+   "sweep_t": 1796986800,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1464.81,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
