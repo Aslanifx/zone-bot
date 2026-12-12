@@ -30,7 +30,8 @@
   },
   "NAS100": {
    "fail_5m": {
-    "first": 1797048055
+    "first": 1797048055,
+    "warned": true
    },
    "last_1h_close": 1797026400,
    "next_1h_try": 1797055212,
@@ -49,7 +50,8 @@
   },
   "USDJPY": {
    "fail_5m": {
-    "first": 1797048055
+    "first": 1797048055,
+    "warned": true
    },
    "last_1h_close": 1797026400,
    "next_1h_try": 1797055212,
