@@ -28,7 +28,7 @@
   "NAS100": {
    "last_1h_close": 1797029999,
    "next_1h_try": 1797036047,
-   "next_5m_try": 1797035148,
+   "next_5m_try": 1797036044,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -44,7 +44,7 @@
   "USDJPY": {
    "last_1h_close": 1797026400,
    "next_1h_try": 1797036328,
-   "next_5m_try": 1797035148,
+   "next_5m_try": 1797036044,
    "src": "JPY=X"
   },
   "XAUUSD": {
