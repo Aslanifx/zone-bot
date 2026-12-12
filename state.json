@@ -4,14 +4,14 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1797062400
+   "last_1h_close": 1797066000
   },
   "ETHUSD": {
-   "last_1h_close": 1797062400
+   "last_1h_close": 1797066000
   },
   "EURUSD": {
    "last_1h_close": 1797030000,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,13 +20,13 @@
     "warned": true
    },
    "last_1h_close": 1797030000,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "next_5m_try": 1797049543,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1797010200,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,18 +35,18 @@
     "warned": true
    },
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "next_5m_try": 1797048045,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -55,13 +55,13 @@
     "warned": true
    },
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "next_5m_try": 1797048045,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797066012,
+   "next_1h_try": 1797069612,
    "src": "GC=F"
   }
  },
@@ -123,64 +123,6 @@
    "top": 27714.25,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 3779.0,
-   "close_price": 3820.300048828125,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1796634000,
-   "hunt_level": 3779.0,
-   "hunt_t": 1796407200,
-   "id": "XAUUSD-B-1796634000",
-   "late": false,
-   "level": 3806.5,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 395,
-   "mss_swing_t": 1796612400,
-   "notified": true,
-   "src": "yahoo:GC=F",
-   "sweep_extreme": 3778.0,
-   "sweep_t": 1796619600,
-   "symbol": "XAUUSD",
-   "tf": "1H",
-   "top": 3806.5,
-   "touch_sent": true,
-   "touch_t": 1796636700,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1.0820168256759644,
-   "close_price": 1.0854227542877197,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1796634000,
-   "hunt_level": 1.0820168256759644,
-   "hunt_t": 1796605200,
-   "id": "EURUSD-B-1796634000",
-   "late": false,
-   "level": 1.0837758779525757,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 396,
-   "mss_swing_t": 1796605200,
-   "notified": true,
-   "src": "yahoo:EURUSD=X",
-   "sweep_extreme": 1.0818997621536255,
-   "sweep_t": 1796612400,
-   "symbol": "EURUSD",
-   "tf": "1H",
-   "top": 1.0837758779525757,
-   "touch_sent": true,
-   "touch_t": 1796843111,
-   "touched": true,
    "win": []
   },
   {
