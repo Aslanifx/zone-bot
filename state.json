@@ -17,6 +17,7 @@
   "GBPUSD": {
    "last_1h_close": 1797030000,
    "next_1h_try": 1797036047,
+   "next_5m_try": 1797035728,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -42,7 +43,7 @@
   },
   "USDJPY": {
    "last_1h_close": 1797026400,
-   "next_1h_try": 1797034857,
+   "next_1h_try": 1797036328,
    "next_5m_try": 1797035148,
    "src": "JPY=X"
   },
