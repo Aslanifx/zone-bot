@@ -10,27 +10,27 @@
    "last_1h_close": 1797260400
   },
   "EURUSD": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -38,7 +38,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1797260400,
+   "last_1h_close": 1797264000,
    "src": "GC=F"
   }
  },
@@ -1085,6 +1085,35 @@
    "touch_sent": true,
    "touch_t": 1797262800,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 3696.5,
+   "close_price": 3690.60009765625,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1797264000,
+   "hunt_level": 3737.5,
+   "hunt_t": 1797231600,
+   "id": "XAUUSD-S-1797264000",
+   "late": false,
+   "level": 3696.5,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 537,
+   "mss_swing_t": 1797242400,
+   "notified": true,
+   "src": "yahoo:GC=F",
+   "sweep_extreme": 3739.699951171875,
+   "sweep_t": 1797249600,
+   "symbol": "XAUUSD",
+   "tf": "1H",
+   "top": 3737.5,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
