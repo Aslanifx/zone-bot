@@ -1135,8 +1135,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1480.33,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797214200,
+   "touched": true,
    "win": []
   },
   {
@@ -1164,8 +1165,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 48069.77,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797214200,
+   "touched": true,
    "win": []
   }
  ]
