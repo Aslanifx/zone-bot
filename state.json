@@ -964,8 +964,9 @@
    "symbol": "USDJPY",
    "tf": "1H",
    "top": 161.7429962158203,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797266700,
+   "touched": true,
    "win": []
   },
   {
@@ -1053,8 +1054,9 @@
    "symbol": "SPX500",
    "tf": "1H",
    "top": 7134.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797266400,
+   "touched": true,
    "win": []
   },
   {
