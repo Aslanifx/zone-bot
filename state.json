@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1797328800
+   "last_1h_close": 1797332400
   },
   "ETHUSD": {
-   "last_1h_close": 1797328800
+   "last_1h_close": 1797332400
   },
   "EURUSD": {
    "last_1h_close": 1797332400,
@@ -992,6 +992,36 @@
    "symbol": "GER40",
    "tf": "1H",
    "top": 25460.470703125,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1351.4,
+   "close_price": 1385.59,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797332400,
+   "hunt_level": 1351.4,
+   "hunt_t": 1797314400,
+   "id": "ETHUSD-B-1797332400",
+   "late": false,
+   "level": 1382.0,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 547,
+   "mss_swing_t": 1797310800,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1350.19,
+   "sweep_t": 1797321600,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1382.0,
    "touch_t": null,
    "touched": false,
    "win": []
