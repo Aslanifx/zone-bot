@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1797357600
+   "last_1h_close": 1797361200
   },
   "ETHUSD": {
-   "last_1h_close": 1797357600
+   "last_1h_close": 1797361200
   },
   "EURUSD": {
    "last_1h_close": 1797361200,
@@ -20,7 +20,7 @@
   "GER40": {
    "last_1h_close": 1797355800,
    "next_1h_try": 1797361839,
-   "next_5m_try": 1797361533,
+   "next_5m_try": 1797362141,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -1023,8 +1023,9 @@
    "symbol": "GBPUSD",
    "tf": "1H",
    "top": 1.2848516702651978,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797361200,
+   "touched": true,
    "win": []
   }
  ]
