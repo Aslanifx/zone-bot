@@ -21,7 +21,8 @@
   },
   "GER40": {
    "fail_5m": {
-    "first": 1797374447
+    "first": 1797374447,
+    "warned": true
    },
    "last_1h_close": 1797355800,
    "next_1h_try": 1797382812,
