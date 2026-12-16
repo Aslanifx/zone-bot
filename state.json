@@ -10,35 +10,35 @@
    "last_1h_close": 1797429600
   },
   "EURUSD": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797436800,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1797429600,
+   "last_1h_close": 1797433200,
    "src": "GC=F"
   }
  },
@@ -129,66 +129,6 @@
    "top": 1.3042230606079102,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1427.56,
-   "close_price": 1413.78,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797001200,
-   "hunt_level": 1464.81,
-   "hunt_t": 1796950800,
-   "id": "ETHUSD-S-1797001200",
-   "late": false,
-   "level": 1427.56,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 496,
-   "mss_swing_t": 1796972400,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1466.5,
-   "sweep_t": 1796986800,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1464.81,
-   "touch_sent": true,
-   "touch_t": 1797002400,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 46160.11,
-   "close_price": 45686.4,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797001200,
-   "hunt_level": 46986.33,
-   "hunt_t": 1796961600,
-   "id": "BTCUSD-S-1797001200",
-   "late": false,
-   "level": 46160.11,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 497,
-   "mss_swing_t": 1796972400,
-   "notified": true,
-   "src": "coinbase:BTC-USD",
-   "sweep_extreme": 47061.15,
-   "sweep_t": 1796983200,
-   "symbol": "BTCUSD",
-   "tf": "1H",
-   "top": 46986.33,
-   "touch_sent": true,
-   "touch_t": 1797002400,
-   "touched": true,
    "win": []
   },
   {
