@@ -7,38 +7,38 @@
    "last_1h_close": 1797422400
   },
   "ETHUSD": {
-   "last_1h_close": 1797422400
+   "last_1h_close": 1797426000
   },
   "EURUSD": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797429600,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1797422400,
+   "last_1h_close": 1797426000,
    "src": "GC=F"
   }
  },
@@ -1083,6 +1083,36 @@
    "touch_sent": true,
    "touch_t": 1797419100,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 26231.5,
+   "close_price": 26374.25,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797426000,
+   "hunt_level": 26231.5,
+   "hunt_t": 1797408000,
+   "id": "NAS100-B-1797426000",
+   "late": false,
+   "level": 26363.0,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 569,
+   "mss_swing_t": 1797397200,
+   "notified": true,
+   "src": "yahoo:NQ=F",
+   "sweep_extreme": 26209.75,
+   "sweep_t": 1797415200,
+   "symbol": "NAS100",
+   "tf": "1H",
+   "top": 26363.0,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
