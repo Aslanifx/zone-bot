@@ -46,36 +46,6 @@
  "zones": [
   {
    "backfill": false,
-   "bottom": 27542.5,
-   "close_price": 27249.0,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1796353200,
-   "hunt_level": 27714.25,
-   "hunt_t": 1796338800,
-   "id": "NAS100-S-1796353200",
-   "late": false,
-   "level": 27542.5,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 366,
-   "mss_swing_t": 1796324400,
-   "notified": true,
-   "src": "yahoo:NQ=F",
-   "sweep_extreme": 27737.0,
-   "sweep_t": 1796346000,
-   "symbol": "NAS100",
-   "tf": "1H",
-   "top": 27714.25,
-   "touch_t": null,
-   "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
    "bottom": 1.3007960319519043,
    "close_price": 1.3002548217773438,
    "dir": "sell",
