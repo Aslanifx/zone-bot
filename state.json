@@ -18,13 +18,8 @@
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "fail_5m": {
-    "first": 1797460243,
-    "warned": true
-   },
    "last_1h_close": 1797442200,
    "next_1h_try": 1797498012,
-   "next_5m_try": 1797459937,
    "src": "^GDAXI"
   },
   "NAS100": {
