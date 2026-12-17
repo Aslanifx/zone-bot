@@ -1172,8 +1172,9 @@
    "symbol": "NAS100",
    "tf": "1H",
    "top": 27058.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797516000,
+   "touched": true,
    "win": []
   },
   {
@@ -1200,8 +1201,9 @@
    "symbol": "SPX500",
    "tf": "1H",
    "top": 7126.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797516000,
+   "touched": true,
    "win": []
   }
  ]
