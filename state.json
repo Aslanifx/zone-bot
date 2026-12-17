@@ -10,36 +10,35 @@
    "last_1h_close": 1797494400
   },
   "EURUSD": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1797442200,
-   "next_1h_try": 1797498012,
+   "last_1h_close": 1797498000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797501600,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1797494400,
+   "last_1h_close": 1797498000,
    "src": "GC=F"
   }
  },
@@ -1110,6 +1109,66 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1380.07,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 48389.0,
+   "close_price": 48549.0,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797498000,
+   "hunt_level": 48389.0,
+   "hunt_t": 1797476400,
+   "id": "US30-B-1797498000",
+   "late": false,
+   "level": 48543.0,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 578,
+   "mss_swing_t": 1797472800,
+   "notified": true,
+   "src": "yahoo:YM=F",
+   "sweep_extreme": 48371.0,
+   "sweep_t": 1797483600,
+   "symbol": "US30",
+   "tf": "1H",
+   "top": 48543.0,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 24798.689453125,
+   "close_price": 25120.05078125,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797498000,
+   "hunt_level": 24798.689453125,
+   "hunt_t": 1797429600,
+   "id": "GER40-B-1797498000",
+   "late": false,
+   "level": 25054.23046875,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 579,
+   "mss_swing_t": 1797422400,
+   "notified": true,
+   "src": "yahoo:^GDAXI",
+   "sweep_extreme": 24778.390625,
+   "sweep_t": 1797436800,
+   "symbol": "GER40",
+   "tf": "1H",
+   "top": 25054.23046875,
    "touch_t": null,
    "touched": false,
    "win": []
