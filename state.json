@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1797469200
+   "last_1h_close": 1797472800
   },
   "ETHUSD": {
-   "last_1h_close": 1797469200
+   "last_1h_close": 1797472800
   },
   "EURUSD": {
    "last_1h_close": 1797472800,
@@ -1087,6 +1087,34 @@
    "symbol": "NAS100",
    "tf": "1H",
    "top": 26424.25,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1310.95,
+   "close_price": 1391.45,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797472800,
+   "hunt_level": 1310.95,
+   "hunt_t": 1796511600,
+   "id": "ETHUSD-B-1797472800",
+   "late": false,
+   "level": 1380.07,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 576,
+   "mss_swing_t": 1797418800,
+   "notified": true,
+   "src": "coinbase:ETH-USD",
+   "sweep_extreme": 1307.95,
+   "sweep_t": 1797433200,
+   "symbol": "ETHUSD",
+   "tf": "1H",
+   "top": 1380.07,
    "touch_t": null,
    "touched": false,
    "win": []
