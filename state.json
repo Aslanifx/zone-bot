@@ -18,13 +18,8 @@
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "fail_5m": {
-    "first": 1797546941,
-    "warned": true
-   },
    "last_1h_close": 1797528600,
    "next_1h_try": 1797584412,
-   "next_5m_try": 1797546939,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -1206,8 +1201,9 @@
    "symbol": "GER40",
    "tf": "1H",
    "top": 25171.349609375,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797580834,
+   "touched": true,
    "win": []
   },
   {
