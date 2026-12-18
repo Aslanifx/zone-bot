@@ -1320,8 +1320,9 @@
    "symbol": "NAS100",
    "tf": "1H",
    "top": 27608.75,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797606000,
+   "touched": true,
    "win": []
   },
   {
@@ -1407,8 +1408,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 44654.22,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797606300,
+   "touched": true,
    "win": []
   },
   {
