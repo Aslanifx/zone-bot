@@ -19,7 +19,8 @@
   },
   "GER40": {
    "fail_5m": {
-    "first": 1797546941
+    "first": 1797546941,
+    "warned": true
    },
    "last_1h_close": 1797528600,
    "next_1h_try": 1797555612,
@@ -1293,8 +1294,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 46250.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797552000,
+   "touched": true,
    "win": []
   }
  ]
