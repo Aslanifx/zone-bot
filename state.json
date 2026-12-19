@@ -45,7 +45,7 @@
   },
   "USDJPY": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797642342,
+   "next_1h_try": 1797645612,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -1479,8 +1479,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1541.19,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1797642300,
+   "touched": true,
    "win": []
   }
  ]
