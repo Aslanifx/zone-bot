@@ -17,35 +17,35 @@
   "GBPUSD": {
    "last_1h_close": 1797634800,
    "next_1h_try": 1797645941,
-   "next_5m_try": 1797645341,
+   "next_5m_try": 1797646258,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1797615000,
-   "next_1h_try": 1797645612,
+   "next_1h_try": 1797649212,
    "src": "^GDAXI"
   },
   "NAS100": {
    "last_1h_close": 1797634799,
    "next_1h_try": 1797645941,
-   "next_5m_try": 1797645341,
+   "next_5m_try": 1797646258,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1797634799,
    "next_1h_try": 1797645941,
-   "next_5m_try": 1797645341,
+   "next_5m_try": 1797646258,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1797634798,
    "next_1h_try": 1797645941,
-   "next_5m_try": 1797645341,
+   "next_5m_try": 1797646258,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797645612,
+   "next_1h_try": 1797649212,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -83,96 +83,6 @@
    "top": 1.3042230606079102,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 3738.10009765625,
-   "close_price": 3735.5,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797213600,
-   "hunt_level": 3763.10009765625,
-   "hunt_t": 1796986800,
-   "id": "XAUUSD-S-1797213600",
-   "late": false,
-   "level": 3738.10009765625,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 516,
-   "mss_swing_t": 1797015600,
-   "notified": true,
-   "src": "yahoo:GC=F",
-   "sweep_extreme": 3764.5,
-   "sweep_t": 1797202800,
-   "symbol": "XAUUSD",
-   "tf": "1H",
-   "top": 3763.10009765625,
-   "touch_sent": true,
-   "touch_t": 1797214500,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1461.65,
-   "close_price": 1457.53,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797213600,
-   "hunt_level": 1480.33,
-   "hunt_t": 1797184800,
-   "id": "ETHUSD-S-1797213600",
-   "late": false,
-   "level": 1461.65,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 517,
-   "mss_swing_t": 1797177600,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1481.12,
-   "sweep_t": 1797202800,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1480.33,
-   "touch_sent": true,
-   "touch_t": 1797214200,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 47371.53,
-   "close_price": 47125.94,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797213600,
-   "hunt_level": 48069.77,
-   "hunt_t": 1797166800,
-   "id": "BTCUSD-S-1797213600",
-   "late": false,
-   "level": 47371.53,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 518,
-   "mss_swing_t": 1797177600,
-   "notified": true,
-   "src": "coinbase:BTC-USD",
-   "sweep_extreme": 48126.32,
-   "sweep_t": 1797184800,
-   "symbol": "BTCUSD",
-   "tf": "1H",
-   "top": 48069.77,
-   "touch_sent": true,
-   "touch_t": 1797214200,
-   "touched": true,
    "win": []
   },
   {
