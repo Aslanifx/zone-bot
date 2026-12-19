@@ -11,7 +11,7 @@
   },
   "EURUSD": {
    "last_1h_close": 1797634800,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,13 +20,13 @@
     "warned": true
    },
    "last_1h_close": 1797634800,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "next_5m_try": 1797654343,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1797615000,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,7 +35,7 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "next_5m_try": 1797652534,
    "src": "NQ=F"
   },
@@ -45,7 +45,7 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "next_5m_try": 1797652534,
    "src": "ES=F"
   },
@@ -55,18 +55,18 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "next_5m_try": 1797652534,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797721212,
+   "next_1h_try": 1797724812,
    "src": "GC=F"
   }
  },
@@ -99,35 +99,6 @@
    "top": 1.3042230606079102,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1410.34,
-   "close_price": 1374.55,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797289200,
-   "hunt_level": 1492.8,
-   "hunt_t": 1796907600,
-   "id": "ETHUSD-S-1797289200",
-   "late": false,
-   "level": 1410.34,
-   "modes": [
-    "L"
-   ],
-   "msg_id": 541,
-   "mss_swing_t": 1797001200,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1496.45,
-   "sweep_t": 1797138000,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1492.8,
-   "touch_sent": true,
-   "touch_t": 1797337800,
-   "touched": true,
    "win": []
   },
   {
