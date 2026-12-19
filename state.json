@@ -5,10 +5,12 @@
  "symbols": {
   "BTCUSD": {
    "last_1h_close": 1797699600,
+   "next_1h_try": 1797705637,
    "next_5m_try": 1797704735
   },
   "ETHUSD": {
    "last_1h_close": 1797699600,
+   "next_1h_try": 1797705637,
    "next_5m_try": 1797704735
   },
   "EURUSD": {
