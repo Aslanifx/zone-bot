@@ -11,7 +11,7 @@
   },
   "EURUSD": {
    "last_1h_close": 1797641940,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,13 +20,13 @@
     "warned": true
    },
    "last_1h_close": 1797641940,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "next_5m_try": 1797654343,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1797615000,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,7 +35,7 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "next_5m_try": 1797652534,
    "src": "NQ=F"
   },
@@ -45,7 +45,7 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "next_5m_try": 1797652534,
    "src": "ES=F"
   },
@@ -55,18 +55,18 @@
     "warned": true
    },
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "next_5m_try": 1797652534,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797728412,
+   "next_1h_try": 1797732012,
    "src": "GC=F"
   }
  },
@@ -99,36 +99,6 @@
    "top": 1.3042230606079102,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 3675.800048828125,
-   "close_price": 3700.800048828125,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1797296400,
-   "hunt_level": 3675.800048828125,
-   "hunt_t": 1797267600,
-   "id": "XAUUSD-B-1797296400",
-   "late": false,
-   "level": 3693.89990234375,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 542,
-   "mss_swing_t": 1797271200,
-   "notified": true,
-   "src": "yahoo:GC=F",
-   "sweep_extreme": 3673.300048828125,
-   "sweep_t": 1797289200,
-   "symbol": "XAUUSD",
-   "tf": "1H",
-   "top": 3693.89990234375,
-   "touch_sent": true,
-   "touch_t": 1797296400,
-   "touched": true,
    "win": []
   },
   {
