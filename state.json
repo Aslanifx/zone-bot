@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1797771600
+   "last_1h_close": 1797775200
   },
   "ETHUSD": {
-   "last_1h_close": 1797771600
+   "last_1h_close": 1797775200
   },
   "EURUSD": {
    "last_1h_close": 1797641940,
@@ -1043,6 +1043,36 @@
    "top": 1567.23,
    "touch_sent": true,
    "touch_t": 1797747000,
+   "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 46254.17,
+   "close_price": 47048.26,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797775200,
+   "hunt_level": 46254.17,
+   "hunt_t": 1797742800,
+   "id": "BTCUSD-B-1797775200",
+   "late": false,
+   "level": 46667.51,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": 625,
+   "mss_swing_t": 1797746400,
+   "notified": true,
+   "src": "coinbase:BTC-USD",
+   "sweep_extreme": 46213.31,
+   "sweep_t": 1797760800,
+   "symbol": "BTCUSD",
+   "tf": "1H",
+   "top": 46667.51,
+   "touch_sent": true,
+   "touch_t": 1797775200,
    "touched": true,
    "win": []
   }
