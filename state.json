@@ -11,7 +11,7 @@
   },
   "EURUSD": {
    "last_1h_close": 1797641940,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
@@ -20,13 +20,13 @@
     "warned": true
    },
    "last_1h_close": 1797641940,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "next_5m_try": 1797654343,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1797615000,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,7 +35,7 @@
     "warned": true
    },
    "last_1h_close": 1797634799,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "next_5m_try": 1797652534,
    "src": "NQ=F"
   },
@@ -45,7 +45,7 @@
     "warned": true
    },
    "last_1h_close": 1797634799,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "next_5m_try": 1797652534,
    "src": "ES=F"
   },
@@ -55,18 +55,18 @@
     "warned": true
    },
    "last_1h_close": 1797634798,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "next_5m_try": 1797652534,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1797631200,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1797634796,
-   "next_1h_try": 1797757212,
+   "next_1h_try": 1797760812,
    "src": "GC=F"
   }
  },
@@ -99,66 +99,6 @@
    "top": 1.3042230606079102,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 7102.5,
-   "close_price": 7096.25,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797325200,
-   "hunt_level": 7117.75,
-   "hunt_t": 1797310800,
-   "id": "SPX500-S-1797325200",
-   "late": false,
-   "level": 7102.5,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 544,
-   "mss_swing_t": 1797314400,
-   "notified": true,
-   "src": "yahoo:ES=F",
-   "sweep_extreme": 7126.0,
-   "sweep_t": 1797318000,
-   "symbol": "SPX500",
-   "tf": "1H",
-   "top": 7117.75,
-   "touch_sent": true,
-   "touch_t": 1797325200,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 25357.119140625,
-   "close_price": 25308.5390625,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797325200,
-   "hunt_level": 25460.470703125,
-   "hunt_t": 1797253200,
-   "id": "GER40-S-1797325200",
-   "late": false,
-   "level": 25357.119140625,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 545,
-   "mss_swing_t": 1797256800,
-   "notified": true,
-   "src": "yahoo:^GDAXI",
-   "sweep_extreme": 25470.69921875,
-   "sweep_t": 1797260400,
-   "symbol": "GER40",
-   "tf": "1H",
-   "top": 25460.470703125,
-   "touch_sent": true,
-   "touch_t": 1797593400,
-   "touched": true,
    "win": []
   },
   {
