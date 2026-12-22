@@ -10,28 +10,27 @@
    "last_1h_close": 1797926400
   },
   "EURUSD": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1797874200,
-   "next_1h_try": 1797930012,
+   "last_1h_close": 1797930000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -39,7 +38,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1797926400,
+   "last_1h_close": 1797930000,
    "src": "GC=F"
   }
  },
@@ -128,68 +127,6 @@
    "top": 1380.07,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 48389.0,
-   "close_price": 48549.0,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1797498000,
-   "hunt_level": 48389.0,
-   "hunt_t": 1797476400,
-   "id": "US30-B-1797498000",
-   "late": false,
-   "level": 48543.0,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 578,
-   "mss_swing_t": 1797472800,
-   "notified": true,
-   "src": "yahoo:YM=F",
-   "sweep_extreme": 48371.0,
-   "sweep_t": 1797483600,
-   "symbol": "US30",
-   "tf": "1H",
-   "top": 48543.0,
-   "touch_sent": true,
-   "touch_t": 1797498000,
-   "touched": true,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 24798.689453125,
-   "close_price": 25120.05078125,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1797498000,
-   "hunt_level": 24798.689453125,
-   "hunt_t": 1797429600,
-   "id": "GER40-B-1797498000",
-   "late": false,
-   "level": 25054.23046875,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 579,
-   "mss_swing_t": 1797422400,
-   "notified": true,
-   "src": "yahoo:^GDAXI",
-   "sweep_extreme": 24778.390625,
-   "sweep_t": 1797436800,
-   "symbol": "GER40",
-   "tf": "1H",
-   "top": 25054.23046875,
-   "touch_sent": true,
-   "touch_t": 1797507000,
-   "touched": true,
    "win": []
   },
   {
@@ -1109,6 +1046,36 @@
    "top": 161.7729949951172,
    "touch_t": 1797919200,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 50246.0,
+   "close_price": 50333.0,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1797930000,
+   "hunt_level": 50246.0,
+   "hunt_t": 1797912000,
+   "id": "US30-B-1797930000",
+   "late": false,
+   "level": 50338.0,
+   "modes": [
+    "L",
+    "N",
+    "O"
+   ],
+   "msg_id": 650,
+   "mss_swing_t": 1797908400,
+   "notified": true,
+   "src": "yahoo:YM=F",
+   "sweep_extreme": 50234.0,
+   "sweep_t": 1797922800,
+   "symbol": "US30",
+   "tf": "1H",
+   "top": 50338.0,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
