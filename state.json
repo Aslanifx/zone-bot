@@ -10,16 +10,16 @@
    "last_1h_close": 1798063200
   },
   "EURUSD": {
-   "last_1h_close": 1798063200,
+   "last_1h_close": 1798070400,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798063200,
+   "last_1h_close": 1798070400,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798066812,
+   "next_1h_try": 1798070412,
    "src": "^GDAXI"
   },
   "NAS100": {
