@@ -7,7 +7,7 @@
    "last_1h_close": 1798016400
   },
   "ETHUSD": {
-   "last_1h_close": 1798012800
+   "last_1h_close": 1798016400
   },
   "EURUSD": {
    "last_1h_close": 1798016400,
@@ -1130,8 +1130,9 @@
    "symbol": "GBPUSD",
    "tf": "1H",
    "top": 1.2797214984893799,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798016400,
+   "touched": true,
    "win": []
   }
  ]
