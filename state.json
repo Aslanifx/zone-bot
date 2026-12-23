@@ -1160,8 +1160,9 @@
    "symbol": "EURUSD",
    "tf": "1H",
    "top": 1.0690613985061646,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798036200,
+   "touched": true,
    "win": []
   },
   {
