@@ -4,7 +4,7 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798009200
+   "last_1h_close": 1798012800
   },
   "ETHUSD": {
    "last_1h_close": 1798009200
@@ -19,19 +19,19 @@
   },
   "GER40": {
    "last_1h_close": 1797960600,
-   "next_1h_try": 1798012812,
+   "next_1h_try": 1798016412,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1798009200,
+   "last_1h_close": 1798012800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1798009200,
+   "last_1h_close": 1798012800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1798009200,
+   "last_1h_close": 1798012800,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -39,7 +39,7 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1798009200,
+   "last_1h_close": 1798012800,
    "src": "GC=F"
   }
  },
@@ -215,37 +215,6 @@
    "top": 7129.5,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1.0726161003112793,
-   "close_price": 1.0726161003112793,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797580800,
-   "hunt_level": 1.0741138458251953,
-   "hunt_t": 1797544800,
-   "id": "EURUSD-S-1797580800",
-   "late": false,
-   "level": 1.0726161003112793,
-   "modes": [
-    "L",
-    "N",
-    "O"
-   ],
-   "msg_id": 595,
-   "mss_swing_t": 1797552000,
-   "notified": true,
-   "src": "yahoo:EURUSD=X",
-   "sweep_extreme": 1.074806571006775,
-   "sweep_t": 1797573600,
-   "symbol": "EURUSD",
-   "tf": "1H",
-   "top": 1.0741138458251953,
-   "touch_sent": true,
-   "touch_t": 1797582642,
-   "touched": true,
    "win": []
   },
   {
