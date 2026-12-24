@@ -7,19 +7,19 @@
    "last_1h_close": 1798088400
   },
   "ETHUSD": {
-   "last_1h_close": 1798088400
+   "last_1h_close": 1798092000
   },
   "EURUSD": {
-   "last_1h_close": 1798088400,
+   "last_1h_close": 1798092000,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798088400,
+   "last_1h_close": 1798092000,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798092012,
+   "next_1h_try": 1798095612,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,7 +35,7 @@
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798088400,
+   "last_1h_close": 1798092000,
    "src": "JPY=X"
   },
   "XAUUSD": {
