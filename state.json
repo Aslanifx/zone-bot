@@ -4,7 +4,7 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798092000
+   "last_1h_close": 1798095600
   },
   "ETHUSD": {
    "last_1h_close": 1798095600
@@ -24,20 +24,20 @@
   },
   "NAS100": {
    "last_1h_close": 1798088400,
-   "next_1h_try": 1798095934,
-   "next_5m_try": 1798095930,
+   "next_1h_try": 1798097138,
+   "next_5m_try": 1798096538,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1798088400,
-   "next_1h_try": 1798095934,
-   "next_5m_try": 1798095930,
+   "next_1h_try": 1798097138,
+   "next_5m_try": 1798096538,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1798088400,
-   "next_1h_try": 1798095934,
-   "next_5m_try": 1798095930,
+   "next_1h_try": 1798097138,
+   "next_5m_try": 1798096538,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -46,7 +46,7 @@
   },
   "XAUUSD": {
    "last_1h_close": 1798088400,
-   "next_1h_try": 1798095934,
+   "next_1h_try": 1798097138,
    "src": "GC=F"
   }
  },
