@@ -25,19 +25,19 @@
   "NAS100": {
    "last_1h_close": 1798088400,
    "next_1h_try": 1798110012,
-   "next_5m_try": 1798108850,
+   "next_5m_try": 1798109744,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1798088400,
    "next_1h_try": 1798110012,
-   "next_5m_try": 1798108850,
+   "next_5m_try": 1798109744,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1798088400,
    "next_1h_try": 1798110012,
-   "next_5m_try": 1798108850,
+   "next_5m_try": 1798109744,
    "src": "YM=F"
   },
   "USDJPY": {
