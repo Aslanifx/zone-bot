@@ -25,19 +25,19 @@
   "NAS100": {
    "last_1h_close": 1798138800,
    "next_1h_try": 1798150537,
-   "next_5m_try": 1798150257,
+   "next_5m_try": 1798151132,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1798138800,
    "next_1h_try": 1798150537,
-   "next_5m_try": 1798150257,
+   "next_5m_try": 1798151132,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1798138800,
    "next_1h_try": 1798150537,
-   "next_5m_try": 1798150257,
+   "next_5m_try": 1798151132,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -1076,8 +1076,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1588.6,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798150200,
+   "touched": true,
    "win": []
   }
  ]
