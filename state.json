@@ -1,6 +1,6 @@
 {
  "algo": 3,
- "heartbeat": "2026-12-23",
+ "heartbeat": "2026-12-24",
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
@@ -19,7 +19,7 @@
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798070412,
+   "next_1h_try": 1798074012,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -35,7 +35,7 @@
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798066800,
+   "last_1h_close": 1798074000,
    "src": "JPY=X"
   },
   "XAUUSD": {
