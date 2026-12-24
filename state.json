@@ -24,19 +24,19 @@
   },
   "NAS100": {
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798146338,
+   "next_1h_try": 1798147837,
    "next_5m_try": 1798146663,
    "src": "NQ=F"
   },
   "SPX500": {
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798146338,
+   "next_1h_try": 1798147837,
    "next_5m_try": 1798146663,
    "src": "ES=F"
   },
   "US30": {
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798146338,
+   "next_1h_try": 1798147837,
    "next_5m_try": 1798146663,
    "src": "YM=F"
   },
@@ -46,7 +46,7 @@
   },
   "XAUUSD": {
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798146338,
+   "next_1h_try": 1798147837,
    "src": "GC=F"
   }
  },
