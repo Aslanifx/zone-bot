@@ -10,36 +10,36 @@
    "last_1h_close": 1798074000
   },
   "EURUSD": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798077612,
+   "next_1h_try": 1798081212,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798081200,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1798074000,
+   "last_1h_close": 1798077600,
    "src": "GC=F"
   }
  },
@@ -215,35 +215,6 @@
    "top": 7129.5,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 43810.55,
-   "close_price": 46976.35,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1797645600,
-   "hunt_level": 43810.55,
-   "hunt_t": 1797465600,
-   "id": "BTCUSD-B-1797645600",
-   "late": false,
-   "level": 46444.44,
-   "modes": [
-    "L"
-   ],
-   "msg_id": 613,
-   "mss_swing_t": 1797530400,
-   "notified": true,
-   "src": "coinbase:BTC-USD",
-   "sweep_extreme": 43773.67,
-   "sweep_t": 1797598800,
-   "symbol": "BTCUSD",
-   "tf": "1H",
-   "top": 46444.44,
-   "touch_sent": true,
-   "touch_t": 1797735600,
-   "touched": true,
    "win": []
   },
   {
