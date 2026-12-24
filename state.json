@@ -24,7 +24,8 @@
   },
   "NAS100": {
    "fail_5m": {
-    "first": 1798110055
+    "first": 1798110055,
+    "warned": true
    },
    "last_1h_close": 1798088400,
    "next_1h_try": 1798117212,
@@ -33,7 +34,8 @@
   },
   "SPX500": {
    "fail_5m": {
-    "first": 1798110055
+    "first": 1798110055,
+    "warned": true
    },
    "last_1h_close": 1798088400,
    "next_1h_try": 1798117212,
@@ -42,7 +44,8 @@
   },
   "US30": {
    "fail_5m": {
-    "first": 1798110055
+    "first": 1798110055,
+    "warned": true
    },
    "last_1h_close": 1798088400,
    "next_1h_try": 1798117212,
