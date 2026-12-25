@@ -23,18 +23,27 @@
    "src": "^GDAXI"
   },
   "NAS100": {
+   "fail_5m": {
+    "first": 1798157739
+   },
    "last_1h_close": 1798138800,
    "next_1h_try": 1798160412,
    "next_5m_try": 1798157462,
    "src": "NQ=F"
   },
   "SPX500": {
+   "fail_5m": {
+    "first": 1798157739
+   },
    "last_1h_close": 1798138800,
    "next_1h_try": 1798160412,
    "next_5m_try": 1798157462,
    "src": "ES=F"
   },
   "US30": {
+   "fail_5m": {
+    "first": 1798157739
+   },
    "last_1h_close": 1798138800,
    "next_1h_try": 1798160412,
    "next_5m_try": 1798157462,
