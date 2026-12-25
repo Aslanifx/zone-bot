@@ -4,17 +4,17 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798153200
+   "last_1h_close": 1798156800
   },
   "ETHUSD": {
-   "last_1h_close": 1798153200
+   "last_1h_close": 1798156800
   },
   "EURUSD": {
-   "last_1h_close": 1798153200,
+   "last_1h_close": 1798160400,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798153200,
+   "last_1h_close": 1798160400,
    "src": "GBPUSD=X"
   },
   "GER40": {
