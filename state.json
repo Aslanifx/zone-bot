@@ -11,7 +11,8 @@
   },
   "EURUSD": {
    "fail_5m": {
-    "first": 1798207252
+    "first": 1798207252,
+    "warned": true
    },
    "last_1h_close": 1798188550,
    "next_1h_try": 1798214412,
