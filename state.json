@@ -11,17 +11,17 @@
   },
   "EURUSD": {
    "last_1h_close": 1798239600,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1798239600,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -30,7 +30,7 @@
     "warned": true
    },
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "next_5m_try": 1798157462,
    "src": "NQ=F"
   },
@@ -40,7 +40,7 @@
     "warned": true
    },
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "next_5m_try": 1798157462,
    "src": "ES=F"
   },
@@ -50,18 +50,18 @@
     "warned": true
    },
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "next_5m_try": 1798157462,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1798189200,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1798138800,
-   "next_1h_try": 1798275612,
+   "next_1h_try": 1798279212,
    "src": "GC=F"
   }
  },
@@ -208,36 +208,6 @@
    "top": 7129.5,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1489.2,
-   "close_price": 1488.99,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797843600,
-   "hunt_level": 1577.55,
-   "hunt_t": 1797656400,
-   "id": "ETHUSD-S-1797843600",
-   "late": false,
-   "level": 1489.2,
-   "modes": [
-    "L",
-    "O"
-   ],
-   "msg_id": 640,
-   "mss_swing_t": 1797624000,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1580.64,
-   "sweep_t": 1797663600,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1577.55,
-   "touch_sent": true,
-   "touch_t": 1797843600,
-   "touched": true,
    "win": []
   },
   {
