@@ -11,17 +11,17 @@
   },
   "EURUSD": {
    "last_1h_close": 1798239600,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1798239600,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798047000,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -30,7 +30,7 @@
     "warned": true
    },
    "last_1h_close": 1798139699,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "next_5m_try": 1798157462,
    "src": "NQ=F"
   },
@@ -40,7 +40,7 @@
     "warned": true
    },
    "last_1h_close": 1798139699,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "next_5m_try": 1798157462,
    "src": "ES=F"
   },
@@ -50,18 +50,18 @@
     "warned": true
    },
    "last_1h_close": 1798139699,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "next_5m_try": 1798157462,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1798189200,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "src": "JPY=X"
   },
   "XAUUSD": {
    "last_1h_close": 1798141497,
-   "next_1h_try": 1798351212,
+   "next_1h_try": 1798354812,
    "src": "GC=F"
   }
  },
@@ -208,34 +208,6 @@
    "top": 7129.5,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 161.56399536132812,
-   "close_price": 161.572998046875,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1797919200,
-   "hunt_level": 161.7729949951172,
-   "hunt_t": 1797890400,
-   "id": "USDJPY-S-1797919200",
-   "late": false,
-   "level": 161.56399536132812,
-   "modes": [
-    "N"
-   ],
-   "msg_id": null,
-   "mss_swing_t": 1797890400,
-   "notified": true,
-   "src": "yahoo:JPY=X",
-   "sweep_extreme": 161.80299377441406,
-   "sweep_t": 1797897600,
-   "symbol": "USDJPY",
-   "tf": "1H",
-   "top": 161.7729949951172,
-   "touch_t": 1797919200,
-   "touched": true,
    "win": []
   },
   {
