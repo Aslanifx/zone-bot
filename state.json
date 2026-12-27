@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798398000
+   "last_1h_close": 1798401600
   },
   "ETHUSD": {
-   "last_1h_close": 1798398000
+   "last_1h_close": 1798401600
   },
   "EURUSD": {
    "last_1h_close": 1798239600,
@@ -914,8 +914,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1602.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798401600,
+   "touched": true,
    "win": []
   }
  ]
