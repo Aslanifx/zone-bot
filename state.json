@@ -10,35 +10,35 @@
    "last_1h_close": 1798477200
   },
   "EURUSD": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "GBPUSD=X"
   },
   "GER40": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798479000,
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798484400,
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1798477200,
+   "last_1h_close": 1798480800,
    "src": "GC=F"
   }
  },
@@ -214,35 +214,6 @@
    "top": 45865.82,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 3583.89990234375,
-   "close_price": 3623.60009765625,
-   "dir": "buy",
-   "expired": false,
-   "formed_close": 1798048800,
-   "hunt_level": 3583.89990234375,
-   "hunt_t": 1797944400,
-   "id": "XAUUSD-B-1798048800",
-   "late": false,
-   "level": 3622.39990234375,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 671,
-   "mss_swing_t": 1798030800,
-   "notified": true,
-   "src": "yahoo:GC=F",
-   "sweep_extreme": 3581.60009765625,
-   "sweep_t": 1798038000,
-   "symbol": "XAUUSD",
-   "tf": "1H",
-   "top": 3622.39990234375,
-   "touch_sent": true,
-   "touch_t": 1798048800,
-   "touched": true,
    "win": []
   },
   {
@@ -660,6 +631,34 @@
    "touch_sent": true,
    "touch_t": 1798448400,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 1.2760310173034668,
+   "close_price": 1.2760473489761353,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1798480800,
+   "hunt_level": 1.2782330513000488,
+   "hunt_t": 1798437600,
+   "id": "GBPUSD-S-1798480800",
+   "late": false,
+   "level": 1.2760310173034668,
+   "modes": [
+    "N"
+   ],
+   "msg_id": 714,
+   "mss_swing_t": 1798459200,
+   "notified": true,
+   "src": "yahoo:GBPUSD=X",
+   "sweep_extreme": 1.2790831327438354,
+   "sweep_t": 1798462800,
+   "symbol": "GBPUSD",
+   "tf": "1H",
+   "top": 1.2782330513000488,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
