@@ -27,7 +27,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798668000,
+   "last_1h_close": 1798675200,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -35,7 +35,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798668000,
+   "last_1h_close": 1798675200,
    "src": "ES=F"
   },
   "US30": {
@@ -43,7 +43,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798668000,
+   "last_1h_close": 1798675200,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -55,7 +55,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798668000,
+   "last_1h_close": 1798675200,
    "src": "GC=F"
   }
  },
