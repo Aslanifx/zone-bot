@@ -38,6 +38,9 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
+   "fail_5m": {
+    "first": 1798636240
+   },
    "last_1h_close": 1798635600,
    "src": "GC=F"
   }
