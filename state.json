@@ -26,6 +26,9 @@
    "src": "NQ=F"
   },
   "SPX500": {
+   "fail_5m": {
+    "first": 1798644658
+   },
    "last_1h_close": 1798642800,
    "src": "ES=F"
   },
