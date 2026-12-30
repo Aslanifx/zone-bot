@@ -30,9 +30,6 @@
    "src": "ES=F"
   },
   "US30": {
-   "fail_5m": {
-    "first": 1798645843
-   },
    "last_1h_close": 1798642800,
    "src": "YM=F"
   },
@@ -41,6 +38,9 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
+   "fail_5m": {
+    "first": 1798646139
+   },
    "last_1h_close": 1798642800,
    "src": "GC=F"
   }
