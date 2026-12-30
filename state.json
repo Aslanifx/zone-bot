@@ -23,21 +23,24 @@
   },
   "NAS100": {
    "fail_5m": {
-    "first": 1798647642
+    "first": 1798647642,
+    "warned": true
    },
    "last_1h_close": 1798650000,
    "src": "NQ=F"
   },
   "SPX500": {
    "fail_5m": {
-    "first": 1798647642
+    "first": 1798647642,
+    "warned": true
    },
    "last_1h_close": 1798650000,
    "src": "ES=F"
   },
   "US30": {
    "fail_5m": {
-    "first": 1798647642
+    "first": 1798647642,
+    "warned": true
    },
    "last_1h_close": 1798650000,
    "src": "YM=F"
@@ -48,7 +51,8 @@
   },
   "XAUUSD": {
    "fail_5m": {
-    "first": 1798647642
+    "first": 1798647642,
+    "warned": true
    },
    "last_1h_close": 1798650000,
    "src": "GC=F"
@@ -932,8 +936,9 @@
    "symbol": "BTCUSD",
    "tf": "1H",
    "top": 48403.9,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798653000,
+   "touched": true,
    "win": []
   },
   {
