@@ -1090,8 +1090,9 @@
    "symbol": "ETHUSD",
    "tf": "1H",
    "top": 1585.5,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798661700,
+   "touched": true,
    "win": []
   }
  ]
