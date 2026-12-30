@@ -30,6 +30,9 @@
    "src": "ES=F"
   },
   "US30": {
+   "fail_5m": {
+    "first": 1798642528
+   },
    "last_1h_close": 1798639200,
    "src": "YM=F"
   },
