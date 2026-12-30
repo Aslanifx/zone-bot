@@ -22,9 +22,6 @@
    "src": "^GDAXI"
   },
   "NAS100": {
-   "fail_5m": {
-    "first": 1798646731
-   },
    "last_1h_close": 1798646400,
    "src": "NQ=F"
   },
