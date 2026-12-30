@@ -23,18 +23,15 @@
    "src": "^GDAXI"
   },
   "NAS100": {
-   "last_1h_close": 1798599600,
-   "next_1h_try": 1798608062,
+   "last_1h_close": 1798610400,
    "src": "NQ=F"
   },
   "SPX500": {
-   "last_1h_close": 1798599600,
-   "next_1h_try": 1798608062,
+   "last_1h_close": 1798610400,
    "src": "ES=F"
   },
   "US30": {
-   "last_1h_close": 1798599600,
-   "next_1h_try": 1798608062,
+   "last_1h_close": 1798610400,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -899,8 +896,9 @@
    "symbol": "SPX500",
    "tf": "1H",
    "top": 7486.25,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798606800,
+   "touched": true,
    "win": []
   },
   {
