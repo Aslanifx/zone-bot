@@ -4,10 +4,10 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798632000
+   "last_1h_close": 1798635600
   },
   "ETHUSD": {
-   "last_1h_close": 1798632000
+   "last_1h_close": 1798635600
   },
   "EURUSD": {
    "last_1h_close": 1798635600,
@@ -38,9 +38,6 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "fail_5m": {
-    "first": 1798635657
-   },
    "last_1h_close": 1798635600,
    "src": "GC=F"
   }
