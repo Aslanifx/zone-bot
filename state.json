@@ -7,7 +7,7 @@
    "last_1h_close": 1798606800
   },
   "ETHUSD": {
-   "last_1h_close": 1798603200
+   "last_1h_close": 1798606800
   },
   "EURUSD": {
    "last_1h_close": 1798606800,
@@ -42,7 +42,8 @@
    "src": "JPY=X"
   },
   "XAUUSD": {
-   "last_1h_close": 1798603200,
+   "last_1h_close": 1798592400,
+   "next_1h_try": 1798610412,
    "src": "GC=F"
   }
  },
