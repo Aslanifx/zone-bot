@@ -10,16 +10,16 @@
    "last_1h_close": 1798693200
   },
   "EURUSD": {
-   "last_1h_close": 1798693200,
+   "last_1h_close": 1798696800,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798693200,
+   "last_1h_close": 1798696800,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798651800,
-   "next_1h_try": 1798696812,
+   "next_1h_try": 1798700412,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -27,8 +27,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798682400,
-   "next_1h_try": 1798696812,
+   "last_1h_close": 1798693200,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -36,8 +35,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798682400,
-   "next_1h_try": 1798696812,
+   "last_1h_close": 1798693200,
    "src": "ES=F"
   },
   "US30": {
@@ -45,8 +43,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798682400,
-   "next_1h_try": 1798696812,
+   "last_1h_close": 1798696800,
    "src": "YM=F"
   },
   "USDJPY": {
@@ -58,8 +55,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798682400,
-   "next_1h_try": 1798696812,
+   "last_1h_close": 1798696800,
    "src": "GC=F"
   }
  },
@@ -1155,6 +1151,92 @@
    "top": 1624.4,
    "touch_t": null,
    "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 3524.699951171875,
+   "close_price": 3579.60009765625,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1798686000,
+   "hunt_level": 3524.699951171875,
+   "hunt_t": 1798650000,
+   "id": "XAUUSD-B-1798686000",
+   "late": true,
+   "level": 3570.0,
+   "modes": [
+    "L",
+    "O"
+   ],
+   "msg_id": 762,
+   "mss_swing_t": 1798642800,
+   "notified": true,
+   "src": "yahoo:GC=F",
+   "sweep_extreme": 3519.39990234375,
+   "sweep_t": 1798678800,
+   "symbol": "XAUUSD",
+   "tf": "1H",
+   "top": 3570.0,
+   "touch_t": null,
+   "touched": false,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7381.25,
+   "close_price": 7391.25,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1798686000,
+   "hunt_level": 7381.25,
+   "hunt_t": 1798671600,
+   "id": "SPX500-B-1798686000",
+   "late": false,
+   "level": 7391.0,
+   "modes": [
+    "N"
+   ],
+   "msg_id": null,
+   "mss_swing_t": 1798671600,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7380.0,
+   "sweep_t": 1798678800,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7391.0,
+   "touch_t": 1798686000,
+   "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 7380.0,
+   "close_price": 7380.5,
+   "dir": "sell",
+   "expired": false,
+   "formed_close": 1798689600,
+   "hunt_level": 7391.0,
+   "hunt_t": 1798671600,
+   "id": "SPX500-S-1798689600",
+   "late": false,
+   "level": 7380.0,
+   "modes": [
+    "L",
+    "N"
+   ],
+   "msg_id": null,
+   "mss_swing_t": 1798678800,
+   "notified": true,
+   "src": "yahoo:ES=F",
+   "sweep_extreme": 7393.5,
+   "sweep_t": 1798682400,
+   "symbol": "SPX500",
+   "tf": "1H",
+   "top": 7391.0,
+   "touch_t": 1798689600,
+   "touched": true,
    "win": []
   }
  ]
