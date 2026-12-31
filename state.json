@@ -4,22 +4,22 @@
  "started": "2026-11-04",
  "symbols": {
   "BTCUSD": {
-   "last_1h_close": 1798722000
+   "last_1h_close": 1798725600
   },
   "ETHUSD": {
    "last_1h_close": 1798722000
   },
   "EURUSD": {
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798651800,
-   "next_1h_try": 1798725612,
+   "next_1h_try": 1798729212,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -27,7 +27,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -35,7 +35,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "ES=F"
   },
   "US30": {
@@ -43,11 +43,11 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798729200,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -55,7 +55,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798722000,
+   "last_1h_close": 1798725600,
    "src": "GC=F"
   }
  },
@@ -1208,6 +1208,34 @@
    "touch_sent": true,
    "touch_t": 1798705200,
    "touched": true,
+   "win": []
+  },
+  {
+   "backfill": false,
+   "bottom": 162.2169952392578,
+   "close_price": 162.7030029296875,
+   "dir": "buy",
+   "expired": false,
+   "formed_close": 1798725600,
+   "hunt_level": 162.2169952392578,
+   "hunt_t": 1798642800,
+   "id": "USDJPY-B-1798725600",
+   "late": false,
+   "level": 162.57899475097656,
+   "modes": [
+    "O"
+   ],
+   "msg_id": 766,
+   "mss_swing_t": 1798635600,
+   "notified": true,
+   "src": "yahoo:JPY=X",
+   "sweep_extreme": 162.18499755859375,
+   "sweep_t": 1798657200,
+   "symbol": "USDJPY",
+   "tf": "1H",
+   "top": 162.57899475097656,
+   "touch_t": null,
+   "touched": false,
    "win": []
   }
  ]
