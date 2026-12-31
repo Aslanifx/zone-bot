@@ -1265,8 +1265,9 @@
    "symbol": "GBPUSD",
    "tf": "1H",
    "top": 1.2703090906143188,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798705200,
+   "touched": true,
    "win": []
   }
  ]
