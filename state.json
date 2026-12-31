@@ -10,16 +10,16 @@
    "last_1h_close": 1798696800
   },
   "EURUSD": {
-   "last_1h_close": 1798696800,
+   "last_1h_close": 1798700400,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
-   "last_1h_close": 1798696800,
+   "last_1h_close": 1798700400,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798651800,
-   "next_1h_try": 1798700412,
+   "next_1h_try": 1798704012,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -43,11 +43,11 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798696800,
+   "last_1h_close": 1798700400,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798696800,
+   "last_1h_close": 1798704000,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -55,7 +55,7 @@
     "first": 1798647642,
     "warned": true
    },
-   "last_1h_close": 1798696800,
+   "last_1h_close": 1798700400,
    "src": "GC=F"
   }
  },
@@ -1178,8 +1178,9 @@
    "symbol": "XAUUSD",
    "tf": "1H",
    "top": 3570.0,
-   "touch_t": null,
-   "touched": false,
+   "touch_sent": true,
+   "touch_t": 1798693200,
+   "touched": true,
    "win": []
   },
   {
