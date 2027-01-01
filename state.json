@@ -17,6 +17,7 @@
   },
   "GBPUSD": {
    "last_1h_close": 1798781445,
+   "next_1h_try": 1798787731,
    "next_5m_try": 1798786543,
    "src": "GBPUSD=X"
   },
