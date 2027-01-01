@@ -28,6 +28,7 @@
     "warned": true
    },
    "last_1h_close": 1798757997,
+   "next_1h_try": 1798764035,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -36,6 +37,7 @@
     "warned": true
    },
    "last_1h_close": 1798757998,
+   "next_1h_try": 1798764035,
    "src": "ES=F"
   },
   "US30": {
@@ -44,11 +46,12 @@
     "warned": true
    },
    "last_1h_close": 1798757998,
+   "next_1h_try": 1798764035,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1798758131,
-   "next_5m_try": 1798762539,
+   "next_5m_try": 1798763435,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -57,6 +60,7 @@
     "warned": true
    },
    "last_1h_close": 1798757995,
+   "next_1h_try": 1798764035,
    "src": "GC=F"
   }
  },
