@@ -51,6 +51,7 @@
   },
   "USDJPY": {
    "last_1h_close": 1798758131,
+   "next_1h_try": 1798764329,
    "next_5m_try": 1798763435,
    "src": "JPY=X"
   },
