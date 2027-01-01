@@ -15,7 +15,7 @@
     "warned": true
    },
    "last_1h_close": 1798781385,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "next_5m_try": 1798799137,
    "src": "EURUSD=X"
   },
@@ -25,13 +25,13 @@
     "warned": true
    },
    "last_1h_close": 1798781445,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "next_5m_try": 1798799137,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798651800,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -40,7 +40,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -49,7 +49,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "src": "ES=F"
   },
   "US30": {
@@ -58,11 +58,11 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "src": "YM=F"
   },
   "USDJPY": {
-   "last_1h_close": 1798808400,
+   "last_1h_close": 1798812000,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -71,7 +71,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798812012,
+   "next_1h_try": 1798815612,
    "src": "GC=F"
   }
  },
@@ -104,36 +104,6 @@
    "top": 45865.82,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1588.1,
-   "close_price": 1584.78,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1798380000,
-   "hunt_level": 1601.7,
-   "hunt_t": 1798362000,
-   "id": "ETHUSD-S-1798380000",
-   "late": false,
-   "level": 1588.1,
-   "modes": [
-    "L",
-    "N"
-   ],
-   "msg_id": 705,
-   "mss_swing_t": 1798365600,
-   "notified": true,
-   "src": "coinbase:ETH-USD",
-   "sweep_extreme": 1602.0,
-   "sweep_t": 1798369200,
-   "symbol": "ETHUSD",
-   "tf": "1H",
-   "top": 1601.7,
-   "touch_sent": true,
-   "touch_t": 1798380000,
-   "touched": true,
    "win": []
   },
   {
