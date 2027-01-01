@@ -11,14 +11,14 @@
   },
   "EURUSD": {
    "last_1h_close": 1798759784,
-   "next_1h_try": 1798770063,
-   "next_5m_try": 1798770040,
+   "next_1h_try": 1798771534,
+   "next_5m_try": 1798770934,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
    "last_1h_close": 1798759784,
-   "next_1h_try": 1798770063,
-   "next_5m_try": 1798770040,
+   "next_1h_try": 1798771534,
+   "next_5m_try": 1798770934,
    "src": "GBPUSD=X"
   },
   "GER40": {
@@ -56,7 +56,7 @@
   "USDJPY": {
    "last_1h_close": 1798758131,
    "next_1h_try": 1798772412,
-   "next_5m_try": 1798770040,
+   "next_5m_try": 1798770934,
    "src": "JPY=X"
   },
   "XAUUSD": {
