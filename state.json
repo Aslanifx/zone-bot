@@ -7,7 +7,7 @@
    "last_1h_close": 1798876800
   },
   "ETHUSD": {
-   "last_1h_close": 1798876800
+   "last_1h_close": 1798880400
   },
   "EURUSD": {
    "fail_5m": {
@@ -15,7 +15,7 @@
     "warned": true
    },
    "last_1h_close": 1798844400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "next_5m_try": 1798863938,
    "src": "EURUSD=X"
   },
@@ -25,13 +25,13 @@
     "warned": true
    },
    "last_1h_close": 1798844400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "next_5m_try": 1798863938,
    "src": "GBPUSD=X"
   },
   "GER40": {
    "last_1h_close": 1798651800,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "^GDAXI"
   },
   "NAS100": {
@@ -40,7 +40,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "NQ=F"
   },
   "SPX500": {
@@ -49,7 +49,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "ES=F"
   },
   "US30": {
@@ -58,12 +58,12 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "YM=F"
   },
   "USDJPY": {
    "last_1h_close": 1798840800,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "JPY=X"
   },
   "XAUUSD": {
@@ -72,7 +72,7 @@
     "warned": true
    },
    "last_1h_close": 1798754400,
-   "next_1h_try": 1798880412,
+   "next_1h_try": 1798884012,
    "src": "GC=F"
   }
  },
@@ -105,35 +105,6 @@
    "top": 45865.82,
    "touch_t": null,
    "touched": false,
-   "win": []
-  },
-  {
-   "backfill": false,
-   "bottom": 1.0676915645599365,
-   "close_price": 1.0676915645599365,
-   "dir": "sell",
-   "expired": false,
-   "formed_close": 1798448400,
-   "hunt_level": 1.0716965198516846,
-   "hunt_t": 1797951600,
-   "id": "EURUSD-S-1798448400",
-   "late": false,
-   "level": 1.0676915645599365,
-   "modes": [
-    "N"
-   ],
-   "msg_id": 712,
-   "mss_swing_t": 1798099200,
-   "notified": true,
-   "src": "yahoo:EURUSD=X",
-   "sweep_extreme": 1.071926236152649,
-   "sweep_t": 1798124400,
-   "symbol": "EURUSD",
-   "tf": "1H",
-   "top": 1.0716965198516846,
-   "touch_sent": true,
-   "touch_t": 1798448400,
-   "touched": true,
    "win": []
   },
   {
