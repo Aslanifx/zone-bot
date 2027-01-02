@@ -10,12 +10,18 @@
    "last_1h_close": 1798862400
   },
   "EURUSD": {
+   "fail_5m": {
+    "first": 1798864251
+   },
    "last_1h_close": 1798844400,
    "next_1h_try": 1798866012,
    "next_5m_try": 1798863938,
    "src": "EURUSD=X"
   },
   "GBPUSD": {
+   "fail_5m": {
+    "first": 1798864251
+   },
    "last_1h_close": 1798844400,
    "next_1h_try": 1798866012,
    "next_5m_try": 1798863938,
